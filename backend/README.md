@@ -61,6 +61,7 @@ The backend exposes a small JSON API.
 Public endpoints:
 
 - `GET /api/health` - basic health check
+- `GET /api/hello` - sample endpoint returning `{"message": "Hello, World!"}`
 - `GET /api/version` - deployed application release version
 - `GET /api/auth/status` - whether backend Basic Auth is enabled
 - `POST /api/auth/login` - credential check endpoint for the frontend login flow
