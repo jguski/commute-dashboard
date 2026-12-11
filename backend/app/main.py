@@ -15,6 +15,7 @@ from .routes.patients import router as patients_router
 from .routes.auth import router as auth_router
 from .routes.features import router as features_router
 from .routes.health import router as health_router
+from .routes.hello import router as hello_router
 from .routes.pgx import router as pgx_router
 from .routes.predict import router as predict_router
 from .routes.tsne import router as tsne_router
@@ -104,6 +105,7 @@ async def log_requests(request: Request, call_next):
     return response
 
 app.include_router(health_router)
+app.include_router(hello_router)
 app.include_router(auth_router)
 app.include_router(features_router)
 app.include_router(patients_router)
